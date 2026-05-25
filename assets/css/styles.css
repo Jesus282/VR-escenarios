@@ -1,0 +1,18 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #000;
+}
+
+#scene-container {
+  width: 100%;
+  height: calc(100vh - 112px);
+}
+
+canvas {
+  display: block;
+}
+
+footer {
+  height: 56px;
+}
